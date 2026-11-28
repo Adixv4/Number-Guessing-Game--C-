@@ -1,0 +1,57 @@
+Objective
+
+Guess the randomly generated secret integer within the allowed number of attempts before running out of tries.
+
+---
+
+1. Choosing a Difficulty Level
+
+Before a round begins, choose one of four difficulty modes (or press "0" to exit). Higher tiers widen the number range and increase your base score multiplier:
+
+| Mode | Number Range | Allowed Attempts | Base Multiplier |
+| --- | --- | --- | --- |
+| "Easy (1)" | 1 – 50 | 10 | 1x |
+| "Medium (2)" | 1 – 100 | 8 | 2x |
+| "Hard (3)" | 1 – 500 | 10 | 4x |
+| "Insane (4)" | 1 – 1000 | 10 | 8x |
+
+---
+
+2. Gameplay & Turn Rules
+
+* "Valid Guesses Only:" Enter an integer within the mode's full range ("1" to "maxRange"). Non-numeric inputs or numbers outside "1" to "maxRange" are rejected and "do not" cost an attempt.
+* "Directional Feedback:" After every wrong valid guess, the game tells you whether your guess was "TOO LOW" or "TOO HIGH" and automatically narrows the displayed target range on screen.
+* "Guess History:" All previous valid guesses in the current round stay visible at the top of the screen—color-coded "blue" if below the target and "red" if above it.
+* "Win & Loss Conditions:"
+* "Win:" Enter the exact secret number on or before your final attempt.
+* "Loss:" Use all allowed attempts without matching the secret number.
+
+
+
+---
+
+### 3. Progressive Hints
+
+Once you have used at least "3 failed attempts", the game unlocks two types of hints after each miss:
+
+* "Thermal Proximity Scan:"
+* "Burning Hot:" Within "5%" of the mode's maximum range from the secret number.
+* "Warm:" Within "15%" of the mode's maximum range.
+* "Ice Cold:" Farther than "15%" away.
+
+
+* "Intel Clues (Milestone Attempts):"
+* "After 3rd failed guess:" Reveals whether the secret number is "even" or "odd".
+* "After 5th failed guess:" Reveals whether the secret number is "divisible by 5".
+* "After 7th+ failed guess:" Reveals the "sum of its digits".
+
+---
+
+
+4. Scoring & High Score Rules
+
+Points are awarded "only when you win" a round:
+
+-Attempt Score: "(Remaining Attempts + 1) × 100 × Difficulty Multiplier" (solving the number faster uses fewer attempts and yields a higher base score).
+-Speed Bonus: Finish the round in "under 30 seconds" to earn "10 bonus points" for every second remaining under 30 (up to "300" bonus points).
+* "All-Time Record:" If your final round score beats the saved record in "HIGHSCOR.DAT", it becomes the new persistent high score.
